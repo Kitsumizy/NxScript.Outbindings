@@ -1,0 +1,7 @@
+-cp ../../src
+-cp .
+-main NxScriptGD
+--cpp out/
+-D dll_import
+-D dll_link
+--macro keep('NxScriptGD')

@@ -1,0 +1,11 @@
+[configuration]
+entry_symbol = "nxscript_gdextension_init"
+compatibility_minimum = "4.1"
+
+[libraries]
+linux.debug.x86_64     = "res://addons/nxscript/bin/linux-x64/libNxScriptGD.so"
+linux.release.x86_64   = "res://addons/nxscript/bin/linux-x64/libNxScriptGD.so"
+windows.debug.x86_64   = "res://addons/nxscript/bin/windows-x64/NxScriptGD.dll"
+windows.release.x86_64 = "res://addons/nxscript/bin/windows-x64/NxScriptGD.dll"
+macos.debug            = "res://addons/nxscript/bin/macos-arm64/libNxScriptGD.dylib"
+macos.release          = "res://addons/nxscript/bin/macos-arm64/libNxScriptGD.dylib"
